@@ -11,7 +11,9 @@ published_pipeline_run = PipelineRun(ws.experiments[experiment_name], run_id)
 RunDetails(published_pipeline_run).show()
 
 from azureml.pipeline.core.run import PipelineRun
+
 from azureml.widgets import RunDetails
 
+
 published_pipeline_run = PipelineRun(ws.experiments[experiment_name], run_id)
-x = RunDetails(published_pipeline_run).show()
+RunDetails(published_pipeline_run).show()
